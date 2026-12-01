@@ -390,14 +390,23 @@
     },
     {
       "date": "2026-11-26",
-      "commits": 0,
+      "commits": 1,
       "issues": 0,
       "tokens": {
-        "claude": 213449,
-        "codex": 0
+        "claude": 320695,
+        "codex": 65271
       },
-      "summary": []
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "서버 기반 답변 응답 처리 개선"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-26T16:30+09:00"
+  "updatedAt": "2026-12-01T12:14+09:00"
 }
