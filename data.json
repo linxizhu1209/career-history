@@ -406,7 +406,27 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 1,
+      "issues": 0,
+      "tokens": {
+        "claude": 498664,
+        "codex": 63775
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "도움말 서버 기본 구성 추가",
+            "매뉴얼 수집 기능 추가"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-01T16:43+09:00"
+  "updatedAt": "2026-12-02T16:30+09:00"
 }
