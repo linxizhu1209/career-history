@@ -429,14 +429,43 @@
     },
     {
       "date": "2026-12-03",
-      "commits": 0,
+      "commits": 1,
       "issues": 0,
       "tokens": {
-        "claude": 743232,
+        "claude": 1050721,
         "codex": 0
       },
-      "summary": []
+      "summary": [
+        {
+          "project": "BrailleConnectivity",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "연결 방식 설정 화면 관련 작업"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "commits": 1,
+      "issues": 1,
+      "tokens": {
+        "claude": 1442698,
+        "codex": 86274
+      },
+      "summary": [
+        {
+          "project": "BrailleStopwatch",
+          "commits": 1,
+          "issues": 1,
+          "lines": [
+            "스톱워치 일시 정지·재시작 시 점자 출력 설정 유지 오류 수정",
+            "일시 정지·재시작 안내의 점자 출력 동작 점검"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-03T16:30+09:00"
+  "updatedAt": "2026-12-04T16:30+09:00"
 }
