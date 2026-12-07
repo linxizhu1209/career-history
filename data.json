@@ -451,7 +451,7 @@
       "commits": 1,
       "issues": 1,
       "tokens": {
-        "claude": 1442698,
+        "claude": 1471674,
         "codex": 86274
       },
       "summary": [
@@ -465,7 +465,27 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "commits": 1,
+      "issues": 0,
+      "tokens": {
+        "claude": 969611,
+        "codex": 116832
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "AI 도움말 검색 기능 추가",
+            "의미 기반 검색 서버 구현"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-04T16:30+09:00"
+  "updatedAt": "2026-12-07T16:30+09:00"
 }
