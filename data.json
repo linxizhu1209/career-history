@@ -488,24 +488,44 @@
     },
     {
       "date": "2026-12-08",
-      "commits": 2,
+      "commits": 3,
       "issues": 0,
       "tokens": {
-        "claude": 905520,
-        "codex": 142666
+        "claude": 985441,
+        "codex": 168705
       },
       "summary": [
         {
           "project": "BrailleAIHelpBotServer",
-          "commits": 2,
+          "commits": 3,
           "issues": 0,
           "lines": [
             "키워드 기반 검색 기능 추가",
-            "검색 방식 개선"
+            "의미 및 키워드 결합 검색 기능 추가",
+            "답변 생성 기능 연동 및 검색 문서 정리"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "commits": 1,
+      "issues": 0,
+      "tokens": {
+        "claude": 569602,
+        "codex": 134304
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "도움말 질의응답 실제 답변 연결"
           ]
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-08T16:30+09:00"
+  "updatedAt": "2026-12-09T16:30+09:00"
 }
