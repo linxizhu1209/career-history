@@ -525,7 +525,34 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "commits": 2,
+      "issues": 0,
+      "tokens": {
+        "claude": 638664,
+        "codex": 113137
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "출처 열기 시 도움말 해당 위치로 이동 기능 개선"
+          ]
+        },
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "매뉴얼에 없는 표현 질문 시 답변 검색 문제 개선"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-09T16:30+09:00"
+  "updatedAt": "2026-12-10T16:30+09:00"
 }
