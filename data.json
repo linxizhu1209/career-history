@@ -531,7 +531,7 @@
       "commits": 2,
       "issues": 0,
       "tokens": {
-        "claude": 638664,
+        "claude": 799750,
         "codex": 113137
       },
       "summary": [
@@ -552,7 +552,36 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 2,
+      "issues": 0,
+      "tokens": {
+        "claude": 737630,
+        "codex": 121279
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "AI 도우미 피드백 전송 기능 추가",
+            "도움 여부 버튼 기능 구현"
+          ]
+        },
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "질문과 답변 기록 저장 기능 구현",
+            "피드백 데이터 저장 처리 추가"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-10T16:30+09:00"
+  "updatedAt": "2026-12-11T16:30+09:00"
 }
