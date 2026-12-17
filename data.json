@@ -584,32 +584,62 @@
     },
     {
       "date": "2026-12-16",
-      "commits": 2,
+      "commits": 4,
       "issues": 0,
       "tokens": {
-        "claude": 457373,
+        "claude": 662094,
         "codex": 0
       },
       "summary": [
         {
           "project": "BrailleAIHelpBot",
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "lines": [
-            "도움 안 됨 피드백 사유 서버 전송 연동",
-            "화면 동작 변경 없는 피드백 입력 처리"
+            "도움 안 됨 피드백 시 질문 연결 전송",
+            "대화 맥락을 반영한 후속 질문 응답 개선"
           ]
         },
         {
           "project": "BrailleAIHelpBotServer",
+          "commits": 2,
+          "issues": 0,
+          "lines": [
+            "도움 안 됨 피드백과 원 답변 연결 기록",
+            "후속 질문 맥락 반영 응답 처리"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "commits": 3,
+      "issues": 0,
+      "tokens": {
+        "claude": 552605,
+        "codex": 50752
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 2,
+          "issues": 0,
+          "lines": [
+            "재질문 시 이전 답변 반복 방지 개선",
+            "중복 피드백 입력 시 최종 평가만 반영되도록 수정"
+          ]
+        },
+        {
+          "project": "BrailleAIHelpBot",
           "commits": 1,
           "issues": 0,
           "lines": [
-            "도움 안 됨 질문과 원본 답변 연결 기록"
+            "반복 피드백 시 고객지원센터 문의 안내 연결",
+            "피드백 전환 후 질문 사유 연결 오류 수정"
           ]
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-16T16:30+09:00"
+  "updatedAt": "2026-12-17T16:30+09:00"
 }
