@@ -613,33 +613,44 @@
     },
     {
       "date": "2026-12-17",
-      "commits": 3,
+      "commits": 4,
       "issues": 0,
       "tokens": {
-        "claude": 552605,
-        "codex": 50752
+        "claude": 603062,
+        "codex": 71502
       },
       "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 2,
+          "issues": 0,
+          "lines": [
+            "답변 피드백 처리 흐름 개선",
+            "긴 질문 입력 제한 및 안내 추가",
+            "기기 소프트웨어 버전 정보 전달 보완"
+          ]
+        },
         {
           "project": "BrailleAIHelpBotServer",
           "commits": 2,
           "issues": 0,
           "lines": [
-            "재질문 시 이전 답변 반복 방지 개선",
-            "중복 피드백 입력 시 최종 평가만 반영되도록 수정"
-          ]
-        },
-        {
-          "project": "BrailleAIHelpBot",
-          "commits": 1,
-          "issues": 0,
-          "lines": [
-            "반복 피드백 시 고객지원센터 문의 안내 연결",
-            "피드백 전환 후 질문 사유 연결 오류 수정"
+            "재질문 시 답변 재생성 개선",
+            "피드백 평가 표시 중복 문제 수정"
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "commits": 0,
+      "issues": 0,
+      "tokens": {
+        "claude": 1226073,
+        "codex": 280679
+      },
+      "summary": []
     }
   ],
-  "updatedAt": "2026-12-17T16:30+09:00"
+  "updatedAt": "2026-12-18T16:30+09:00"
 }
