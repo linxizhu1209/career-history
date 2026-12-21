@@ -643,14 +643,52 @@
     },
     {
       "date": "2026-12-18",
-      "commits": 0,
+      "commits": 2,
       "issues": 0,
       "tokens": {
-        "claude": 1226073,
+        "claude": 1584408,
         "codex": 280679
       },
-      "summary": []
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "답변 생성 흐름 변경 및 구독 여부 확인 로직 추가",
+            "구독 미가입 사용자 안내 메시지 처리"
+          ]
+        },
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "답변 AI 호출 구조 변경에 따른 서버 처리 정리",
+            "클라이언트 연동을 위한 요청 생성 및 응답 처리 변경"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "commits": 1,
+      "issues": 0,
+      "tokens": {
+        "claude": 921257,
+        "codex": 70117
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "문의 연결 버튼 비활성 처리"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-18T16:30+09:00"
+  "updatedAt": "2026-12-21T16:30+09:00"
 }
