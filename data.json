@@ -672,10 +672,10 @@
     },
     {
       "date": "2026-12-21",
-      "commits": 1,
+      "commits": 2,
       "issues": 0,
       "tokens": {
-        "claude": 921257,
+        "claude": 993459,
         "codex": 70117
       },
       "summary": [
@@ -684,11 +684,48 @@
           "commits": 1,
           "issues": 0,
           "lines": [
-            "문의 연결 버튼 비활성 처리"
+            "고객센터 연결 버튼 비활성 처리"
+          ]
+        },
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "매뉴얼 외 답변을 FAQ로 검색 대상에 추가",
+            "FAQ 검색 자동 반영 주기 설정"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "commits": 2,
+      "issues": 0,
+      "tokens": {
+        "claude": 634427,
+        "codex": 54414
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "제품 언어에 맞는 매뉴얼 기준 질문 처리"
+          ]
+        },
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "다국어 매뉴얼 검색 및 언어별 답변 지원",
+            "지원하지 않는 언어 요청 거부 처리"
           ]
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T16:30+09:00"
+  "updatedAt": "2026-12-22T16:30+09:00"
 }
