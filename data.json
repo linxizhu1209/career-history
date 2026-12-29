@@ -779,7 +779,38 @@
         "codex": 0
       },
       "summary": []
+    },
+    {
+      "date": "2026-12-28",
+      "commits": 1,
+      "issues": 0,
+      "tokens": {
+        "claude": 475981,
+        "codex": 0
+      },
+      "summary": [
+        {
+          "project": "BrailleConnectivity",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "블루투스 HID 연결 모드 전환 기능 추가",
+            "점자 HID와 키보드 HID 간 전송 방식 전환",
+            "전환 설정 기본값 지정 및 재실행 시 유지"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "commits": 0,
+      "issues": 0,
+      "tokens": {
+        "claude": 94729,
+        "codex": 0
+      },
+      "summary": []
     }
   ],
-  "updatedAt": "2026-12-28T09:06+09:00"
+  "updatedAt": "2026-12-29T09:06+09:00"
 }
