@@ -803,14 +803,25 @@
     },
     {
       "date": "2026-12-29",
-      "commits": 0,
+      "commits": 1,
       "issues": 0,
       "tokens": {
-        "claude": 94729,
-        "codex": 0
+        "claude": 1270534,
+        "codex": 86989
       },
-      "summary": []
+      "summary": [
+        {
+          "project": "BrailleConnectivity",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "스크린리더 연결 안내 출력 조건 개선",
+            "백그라운드 연결 상태 알림 중복 출력 수정",
+            "화면 복귀 시 마지막 연결 상태 안내 처리"
+          ]
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T09:06+09:00"
+  "updatedAt": "2026-12-29T16:30+09:00"
 }
