@@ -803,25 +803,72 @@
     },
     {
       "date": "2026-12-29",
-      "commits": 1,
+      "commits": 2,
       "issues": 0,
       "tokens": {
-        "claude": 1270534,
-        "codex": 86989
+        "claude": 1430821,
+        "codex": 120051
       },
       "summary": [
+        {
+          "project": "BrailleAIHelpBotServer",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "개발자용 답변 기록·평가 확인 관리 기능 추가",
+            "FAQ 수정 후 즉시 반영 기능 추가"
+          ]
+        },
         {
           "project": "BrailleConnectivity",
           "commits": 1,
           "issues": 0,
           "lines": [
-            "스크린리더 연결 안내 출력 조건 개선",
-            "백그라운드 연결 상태 알림 중복 출력 수정",
-            "화면 복귀 시 마지막 연결 상태 안내 처리"
+            "백그라운드 연결 상태 안내 출력 중지 처리",
+            "화면 복귀 시 마지막 연결 상태 1회 안내 개선"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "commits": 5,
+      "issues": 0,
+      "tokens": {
+        "claude": 955409,
+        "codex": 184570
+      },
+      "summary": [
+        {
+          "project": "BrailleAIHelpBot",
+          "commits": 2,
+          "issues": 0,
+          "lines": [
+            "정적 분석 이슈 수정, 동작 변경 없음",
+            "대화 목록을 항목별 읽기 전용 창으로 변경",
+            "항목 이동과 줄·문장 단위 읽기 흐름 개선"
+          ]
+        },
+        {
+          "project": "BrailleConnectivity",
+          "commits": 2,
+          "issues": 0,
+          "lines": [
+            "정적 분석 이슈 수정, 동작 변경 없음",
+            "지원 중단된 API 사용 부분 개선",
+            "블루투스 연결 및 오디오 연결 동작 확인"
+          ]
+        },
+        {
+          "project": "다국어 리소스",
+          "commits": 1,
+          "issues": 0,
+          "lines": [
+            "문구 리소스 업데이트 반영"
           ]
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-29T16:30+09:00"
+  "updatedAt": "2026-12-30T16:30+09:00"
 }
